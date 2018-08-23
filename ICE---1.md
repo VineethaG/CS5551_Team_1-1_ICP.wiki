@@ -32,10 +32,8 @@ height="600"/>
 <br/>
 
 <li><h3>Gitbash(Shell):</h3></li>
-<img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/gitbash1.png" width="910" 
-height="600"/>
-<img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/Gitbash.PNG" width="910" 
-height="600"/>
+<img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/gitbash1.png"/>
+<img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/Gitbash.PNG"/>
 <img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/Gitbash2.PNG" width="910" 
 height="600"/>
 </ul>
