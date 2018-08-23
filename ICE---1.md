@@ -8,7 +8,7 @@
 <h2>GitHub desktop and Gitshell:</h2>
 <p align="justify">Git is a version control system for tracking changes in files and coordinating work on those files among multiple people. It is primarily used for source code management in software development and GitHub is a web-based hosting service for version control using git.</p>
 
-<ol type='a'>
+<ul>
    <li> <h3>Create Git remote repository using Git account:</h3></li>
         <p>New Repository 'ASE-Lab_Assignments' is created in GitHub.</p>
          <img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/git.png" width="910" 
@@ -38,12 +38,13 @@ height="600"/>
 height="600"/>
 <img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/Gitbash2.PNG" width="910" 
 height="600"/>
-</ol>
+</ul>
 
 <h2> Zenhub:</h2>
 <p>ZenHub is the project management tool that integrates natively within GitHub's user interface.</p>
 <img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/Zenhub.PNG" width="950" 
-/>
+/><br/>
+<p>Creating Milestones</p>
 <img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/ZenhubMilestone.PNG" width="950" 
 />
 
@@ -57,8 +58,7 @@ height="600"/>
 
 <h2> WebStorm: </h2>
 <p align='Justify'> WebStorm is a cross-platform IDE primarily for web, JavaScript and TypeScript development. WebStorm gives the best coding assistance for JavaScript, HTML and CSS and a wide range of modern web technologies.</p>
-<img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/Webstrom.PNG" width="950" 
-height="600"/>
+<img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/Webstrom.PNG"/>
 
 <br/>
 <br/>
@@ -70,8 +70,7 @@ height="600"/>
 
 <h2>Brackets:</h2>
 <p>Brackets is an open-source editor written in HTML, CSS, and JavaScript with a primary focus on web development.</p>
-<img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/brackets.PNG" width="950" 
-height="600"/>
+<img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/brackets.PNG"/>
 
 <br/>
 <br/>
@@ -84,7 +83,5 @@ height="600"/>
 <br/>
 <img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/NPM%2C%20node%2C%20ionic.PNG" width="925"/>
 </ul>
-
-
 </body>
 </html>
