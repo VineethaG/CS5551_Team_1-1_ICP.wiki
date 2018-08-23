@@ -50,8 +50,7 @@ height="600"/>
 
 <h2> Creatly:</h2>
 <p>Creately is an team collaboration diagramming software and used to draw flowcharts, mindmaps, wireframes, business diagrams and more.</p>
-<img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/Creately.PNG" width="950" 
-height="600"/>
+<img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/Creately.PNG"/>
 
 <br/>
 <br/>
