@@ -18,14 +18,14 @@
        <p>Created repository is cloned to local and created a Source and Documentation folder.</p>
        <img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/clonning.png"/>
 <br/>
-<br/>
 
-<p>Cloned to local</p>
+
+<h4>Cloned to local</h4>
 <img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/cloned_to_local.png"/>
 <br/>
 <br/>
 
-<p>Created a sample file in local repository. </p>
+<h4>Created a sample file in local repository. </h4>
 <img src="https://github.com/VineethaG/ASE-Lab_Assignmnets/blob/master/ICE%201/documentation/Screenshots/git5.png" width="910" 
 height="600"/>
 <br/>
