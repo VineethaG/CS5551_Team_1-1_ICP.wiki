@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html>
 <body>
-<h3><p>Name:</p>Vineetha GUmmadi</h3>
-<h3><p>Class ID:</p>15</h3>
+<h3>Name:Vineetha GUmmadi</h3>
+<h3>Class ID:15</h3>
 
 <h3 align='center'>INSTALLATION OF TOOLS</h3>
 <h2>Objective:</h2>
