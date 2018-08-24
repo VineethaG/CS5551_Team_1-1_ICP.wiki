@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 <html>
-<body >
+<body>
+<h3><p>Name:</p>Vineetha GUmmadi</h3>
+<h3><p>Class ID:</p>15</h3>
+
 <h3 align='center'>INSTALLATION OF TOOLS</h3>
 <h2>Objective:</h2>
 <p align="justify">The main aim of this tutorial is to get an idea about the GitHub & Gitbash basic tasks, Git Project Management Tasks, WebStorm installation, Android Studio installation, Brackets, Ionic, Node, NPM installations. </p>
