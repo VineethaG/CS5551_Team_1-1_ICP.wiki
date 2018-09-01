@@ -15,7 +15,7 @@ Mail ID: vgk9k@mail.umkc.edu</pre>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/Homepage.png"/>
 <br/>
 <br/>
-<p>Enter State Code and City Name and click on Show Weather button.</p>
+<p>Enter State Code and City Name and click on Show Weather button. Weather details will be shown as below</p>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/weatherDetails.png"/>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/htmlCodeSnippet.png">
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/scriptCodeSnippet.png">
