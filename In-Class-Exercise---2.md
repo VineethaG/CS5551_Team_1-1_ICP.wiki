@@ -7,7 +7,6 @@
 Class Id: 15
 Mail ID: vgk9k@mail.umkc.edu</pre>
 </header>
-<h1 align="center">ICP-2</h1>
 <h3> Objective:</h3>
 <p align="justify">The objective of this exercice is to learn HTML5, CSS3, Java Script, Bootstrap, JS Lint, AngularJS, AJAX. and to create a single page application. </p>
 <h3>Approach</h3>
