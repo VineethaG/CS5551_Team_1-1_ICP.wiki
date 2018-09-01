@@ -36,7 +36,7 @@ Used ng-show directive to display if the length of the data is greater than zero
 <h4>If state code/city name are Invalid</h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/details_not_foundError.png">
 
-<h4>Source Code:</h4>
+Source Code:
 <a src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/source/WeatherApplication.html">
 https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/source/WeatherApplication.html
 </a>
