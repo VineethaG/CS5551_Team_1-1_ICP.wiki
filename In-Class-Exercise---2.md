@@ -11,12 +11,12 @@ Mail ID: vgk9k@mail.umkc.edu</pre>
 <h3> Objective:</h3>
 <p align="justify">The objective of this exercice is to learn HTML5, CSS3, Java Script, Bootstrap, JS Lint, AngularJS, AJAX. and to create a single page application. </p>
 <h3>Approach</h3>
-<p align="justify">In this ICP we have designed a <b>"Weather Application"</b> which has 2 text fields that takes state code and city name. By passing the state code and city name, weather details for next 5 hours like weather condition, temperature, feelslike etc will be displayed.</p>
+<p align="justify">We have designed a <b>"Weather Application"</b> which has 2 text fields that takes state code and city name. By passing the state code and city name, weather details for next 5 hours like weather condition, temperature, feelslike etc will be displayed.</p>
 <p align="justify">Below is the home page, code is written using AngularJS, HTML, CSS, Java Script and using API <a href='http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/MO/Kansas.json'>http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/MO/Kansas%20city.json</a></p>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/Homepage.png"/>
 <br/>
 <br/>
-<p>Give the State code and city name and click on Show Weather button.</p>
+<p>Enter State Code and City Name and click on Show Weather button.</p>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/weatherDetails.png"/>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/htmlCodeSnippet.png">
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/scriptCodeSnippet.png">
