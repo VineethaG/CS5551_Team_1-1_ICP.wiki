@@ -29,9 +29,11 @@ Mail ID: vgk9k@mail.umkc.edu</pre>
 Used ng-show directive to display if the length of the data is greater than zero(i.e data is present in JSON). ng-repeat directive to display each hour and 'limitTo' to limit the number of hours to 5. Displayed the required weather details.</h4>
 <h4>Validating the conditions if State code/City name or Invalid data entered</h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/scriptCodeSnippet2.png"><br/>
-
+<h4>If state code/city name are null or empty, error message will be shown.</h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/State_Code_error.png">
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/City_name_error.png">
+
+<h4>If state code/city name are Invalid</h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/details_not_foundError.png">
 
 </body>
