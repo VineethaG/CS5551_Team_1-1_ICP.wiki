@@ -15,3 +15,8 @@ Objective of this ICP is to get knowledge about REST API's. Using Nutritionix AP
 <h3>Home Page:</h3>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%203/doc/ICE%203/home_page.png"/>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%203/doc/ICE%203/calorie_details_page.png"/>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%203/doc/ICE%203/details.png"/>
+<h3>Displaying the Calorie Imformation Using Bootstrap: </h3>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%203/doc/ICE%203/displaying%20the%20calorie%20details.png">
+<h3>Controllers for API's:</h3>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%203/doc/ICE%203/api_js.png">
