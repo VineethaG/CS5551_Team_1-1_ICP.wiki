@@ -11,4 +11,7 @@ Mail ID: vgk9k@mail.umkc.edu</pre>
 <p align="justify">
 Objective of this ICP is to get knowledge about REST API's. Using Nutritionix API to get the Calorie details. Using Watson Text to Speech API. </p>
 <h3>Nutrition API:</h3><a href="https://api.nutritionix.com/v1_1/search/phrase=Mango?results=0:5&fields=*&appId=490540eb&appKey=98ffc5fab2e74ba594fa8756e8f059be">https://api.nutritionix.com/v1_1/search/phrase=Mango?results=0:5&fields=*&appId=490540eb&appKey=98ffc5fab2e74ba594fa8756e8f059be</a>
-<h3>Watson Text to Speech: </h3><a href="https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=7f8d1c55-c516-4760-9d93-500d1d8884c4&password=UOYrd3jxSkVY&text=Mango>https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=7f8d1c55-c516-4760-9d93-500d1d8884c4&password=UOYrd3jxSkVY&text=mango</a>
+<h3>Watson Text to Speech: </h3><a href="https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=7f8d1c55-c516-4760-9d93-500d1d8884c4&password=UOYrd3jxSkVY&text=Mango">https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=7f8d1c55-c516-4760-9d93-500d1d8884c4&password=UOYrd3jxSkVY&text=mango</a>
+<h3>Home Page:</h3>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%203/doc/ICE%203/home_page.png"/>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%203/doc/ICE%203/calorie_details_page.png"/>
