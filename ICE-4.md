@@ -27,6 +27,12 @@ Mail ID: vgk9k@mail.umkc.edu</pre>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/translate.xmlcode.png">
 <h4>On clicking logout button, "logout" function will be called and redirected to login page & starts as new task by removing stack back  </h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/logoutcode.png">
+<h3>References:</h3>
+<ul>
+<li>https://tech.yandex.com/translate/</li>
+<li><b>Hash Map:</b> https://stackoverflow.com/questions/3422388/android-get-value-from-hashmap</li>
+<li><b>Spinner:</b>https://developer.android.com/guide/topics/ui/controls/spinner</li>
+</ul>
 
 </body>
 </html>
