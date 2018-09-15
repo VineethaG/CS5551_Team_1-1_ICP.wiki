@@ -29,9 +29,10 @@ Mail ID: vgk9k@mail.umkc.edu</pre>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/logoutcode.png">
 <h3>References:</h3>
 <ul>
-<li>https://tech.yandex.com/translate/</li>
-<li><b>Hash Map:</b> https://stackoverflow.com/questions/3422388/android-get-value-from-hashmap</li>
-<li><b>Spinner:</b>https://developer.android.com/guide/topics/ui/controls/spinner</li>
+<li><b> API:</b> <a href="https://tech.yandex.com/translate/">https://tech.yandex.com/translate/</a></li>
+<li><b>Hash Map:</b> <a href="https://stackoverflow.com/questions/3422388/android-get-value-from-hashmap">https://stackoverflow.com/questions/3422388/android-get-value-from-hashmap</a></li>
+<li><b>Spinner:</b> <a href="https://developer.android.com/guide/topics/ui/controls/spinner">https://developer.android.com/guide/topics/ui/controls/spinner</a></li>
+<li><b>Clearing the Activity Stack after logout:</b> <a href="http://sawchenko.net/blog/android/2014/02/04/Clearing-Activity-Stack/">http://sawchenko.net/blog/android/2014/02/04/Clearing-Activity-Stack/</a></li>
 </ul>
 
 </body>
