@@ -12,10 +12,19 @@ Mail ID: vgk9k@mail.umkc.edu</pre>
 <p align="justify">We have designed the language translation application using <a href="https://translate.yandex.com/developers/keys">Yandex API</a> in Android Studio</p>
 <h4 align="justify">Task 1 is validating the credentials</h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/code1.png"/>
-<p>Below is the home page</p>
+<h4>Below is the home page</h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/loginem.png"/>
 <h4>When On clicking SignIn button, 'checkCredentials' method will be called. This method validates the Username & Password and redirects to TranslateActivity.</h4>
 <h4>Below is the TranslateActivity page.</h4>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/homeem.png"/>
+<h4>We can translate the text given from one language to other langiage.  </h4>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/translateHomepage.png">
+<h4>Added the Spinner for Input selected and Output selected languages. Spinner displays a dropdown menu with all other available values, from which the user can select a new one.</h4>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/xmlcode.png">
+<h4>Added the Array of strings in XML resource for both input language and output language</h4>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/strings.xmlcode.png">
+<h4>On clicking logout button, "logout" function will be called and redirected to login page & starts as new task by removing stack back  </h4>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/logoutcode.png">
 
 </body>
 </html>
