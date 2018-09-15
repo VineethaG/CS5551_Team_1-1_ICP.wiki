@@ -36,19 +36,19 @@ Mail ID: vgk9k@mail.umkc.edu</pre>
 </ul>
 <h4><b>Documnetation Link:</b><a href="https://drive.google.com/open?id=1SxwUXIggUXkM6h-gpEw2wJ60YNAlQC3N">https://drive.google.com/open?id=1SxwUXIggUXkM6h-gpEw2wJ60YNAlQC3N</a></h4>
 <h2>1. Differentiate Linear, Framed, Relative & Constrained layout</h2>
-<h3>Relative Layout: Positions of elements in the view are relative to each other. For example, We can set the element to bottom left or right of the view. </h3>
-<h3>Linear Layout: It aligns all children in single direction. Layout direction can be specified using android: orientation attribute</h3>
-<h3>Constrained Layout: This layout uses the constraints to determine the position of the element. A constraint represents a connection or alignment to another view, the parent layout, or an invisible guideline. It is like Relative layout but more flexible.</h3>
-<h3>Framed Layout: It is used to block an area to display the single item on the screen. We can multiple children like text view, image view to the framed layout. <h3>
+<b>Relative Layout: Positions of elements in the view are relative to each other. For example, We can set the element to bottom left or right of the view. </b>
+<b>Linear Layout: It aligns all children in single direction. Layout direction can be specified using android: orientation attribute</b>
+<b>Constrained Layout: This layout uses the constraints to determine the position of the element. A constraint represents a connection or alignment to another view, the parent layout, or an invisible guideline. It is like Relative layout but more flexible.</b>
+<b>Framed Layout: It is used to block an area to display the single item on the screen. We can multiple children like text view, image view to the framed layout. <b>
 
 <h2>2. Differentiate implicit and explicit intent</h2>
-<h3>Explicit Intent: Explicit intents are used with in application to switch from one activity to other and pass the data from one to other activity. <h3>
+<b>Explicit Intent: Explicit intents are used with in application to switch from one activity to other and pass the data from one to other activity. <b>
 <pre>public void logout(View view) {
     Intent intent = new Intent(TranslateActivity.this, LoginActivity.class);
     intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
     intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TASK);
     startActivity(intent);</pre>
-<h3>Implicit Intent: It declares the action to perform like view, edit and get. </h3>
+<b>Implicit Intent: It declares the action to perform like view, edit and get. </b>
 <pre>Uri webpage = Uri.parse("http://www.android.com");
 Intent webIntent = new Intent(Intent.ACTION_VIEW, webpage)</pre>
 
