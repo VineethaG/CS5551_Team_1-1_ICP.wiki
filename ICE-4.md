@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html>
-<title> ICE 4</title>
 <body>
 <header>
 <pre>Name: Vineetha Gummadi
@@ -8,11 +7,16 @@ Class Id: 15
 Mail ID: vgk9k@mail.umkc.edu</pre>
 </header>
 <h3> Objective:</h3>
-<p align="justify">The objective of this exercice is to learn HTML5, CSS3, Java Script, Bootstrap, JS Lint, AngularJS, AJAX. and to create a single page application. </p>
+<p align="justify">The objective of this exercise is to understand the Android programming, XML files for View, Intent to use with startActivity to launch/redirect Activity. </p>
 <h3>Approach</h3>
-<p align="justify">We have designed a <b>"Weather Application"</b> which has 2 text fields that takes state code and city name. By passing the state code and city name, weather details for next 5 hours like weather condition, temperature, feelslike etc will be displayed.</p>
-<p align="justify">Below is the home page, code is written using AngularJS, HTML, CSS, Java Script and using API <a href='http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/MO/Kansas.json'>http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/MO/Kansas%20city.json</a></p>
-<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%202/documentation/Screenshots/Homepage.png"/>
+<p align="justify">We have designed the language translation application using <a href="https://translate.yandex.com/developers/keys">Yandex API</a> in Android Studio</p>
+<p align="justify">Task 1 is validating the credentials</p>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/code1.png"/>
+<p>Below is the home page</p>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/loginem.png"/>
+<p>When On clicking SignIn button, 'checkCredentials' method will be called. This method validates the Username & Password and redirects to TranslateActivity.</p>
+<p>Below is the TranslateActivity page.</p>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/homeem.png">
 <br/>
 <br/>
 <p>Enter State Code and City Name and click on Show Weather button. Weather details will be shown as below</p>
