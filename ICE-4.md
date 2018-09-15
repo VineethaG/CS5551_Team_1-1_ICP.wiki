@@ -36,10 +36,10 @@ Mail ID: vgk9k@mail.umkc.edu</pre>
 </ul>
 <h4><b>Documnetation Link:</b><a href="https://drive.google.com/open?id=1SxwUXIggUXkM6h-gpEw2wJ60YNAlQC3N">https://drive.google.com/open?id=1SxwUXIggUXkM6h-gpEw2wJ60YNAlQC3N</a></h4>
 <h2>1. Differentiate Linear, Framed, Relative & Constrained layout</h2>
-<b>Relative Layout: Positions of elements in the view are relative to each other. For example, We can set the element to bottom left or right of the view. </b>
-<b>Linear Layout: It aligns all children in single direction. Layout direction can be specified using android: orientation attribute</b>
-<b>Constrained Layout: This layout uses the constraints to determine the position of the element. A constraint represents a connection or alignment to another view, the parent layout, or an invisible guideline. It is like Relative layout but more flexible.</b>
-<b>Framed Layout: It is used to block an area to display the single item on the screen. We can multiple children like text view, image view to the framed layout. <b>
+<p><b>Relative Layout: </b>Positions of elements in the view are relative to each other. For example, We can set the element to bottom left or right of the view. </p>
+<p><b>Linear Layout:</b> It aligns all children in single direction. Layout direction can be specified using android: orientation attribute</p>
+<p><b>Constrained Layout:</b> This layout uses the constraints to determine the position of the element. A constraint represents a connection or alignment to another view, the parent layout, or an invisible guideline. It is like Relative layout but more flexible.</p>
+<p><b>Framed Layout:</b> It is used to block an area to display the single item on the screen. We can multiple children like text view, image view to the framed layout. </p>
 
 <h2>2. Differentiate implicit and explicit intent</h2>
 <b>Explicit Intent: Explicit intents are used with in application to switch from one activity to other and pass the data from one to other activity. <b>
