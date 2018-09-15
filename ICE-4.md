@@ -23,6 +23,8 @@ Mail ID: vgk9k@mail.umkc.edu</pre>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/xmlcode.png">
 <h4>Added the Array of strings in XML resource for both input language and output language</h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/strings.xmlcode.png">
+<h4>Coverted the selected value from spinner to string. Used hash map to convert the selected value to required codes. Converted codes are then passed to API.</h4>
+<img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/translate.xmlcode.png">
 <h4>On clicking logout button, "logout" function will be called and redirected to login page & starts as new task by removing stack back  </h4>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%204/documentation/screenshots/logoutcode.png">
 
