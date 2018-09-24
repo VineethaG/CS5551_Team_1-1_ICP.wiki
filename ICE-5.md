@@ -22,6 +22,10 @@ Mail ID: vgk9k@mail.umkc.edu</pre>
 <h6>Fragment is to  act as a container for the map and to provide access to the GoogleMap object. </h6>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%205/documentation/screenshots/fragment.png">
 <p>Code to display the location, Latitude, Logitude. </p>
+<h6><strong>LocationMAnager</strong> class provides access to the device location services. <strong>getLastKnownLocation</strong> returns a Location indicating the data from the last known location fix obtained from the GPS provider. <strong>Geocoder</strong> class is the process of transforming a street address or other description of a location into a (latitude, longitude) coordinate. <strong>getFromLocation:</strong> returns an array of Addresses that are known to describe the area immediately surrounding the given latitude and longitude.
+
+
+</h6>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%205/documentation/screenshots/getDevicelocation.png">
 <h5>Output: </h5>
 <img src="https://github.com/VineethaG/CS5551_Team_1-1_ICP/blob/master/ICE%205/documentation/screenshots/output.png">
