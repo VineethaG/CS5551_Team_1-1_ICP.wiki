@@ -17,7 +17,9 @@ web: node app.js
 <p>--> git add .</p>
 <p>--> git commit -am "ICP10"</p>
 <p>--> heroku create</p>
-By using Heroku create it will create a Git URL where we can use it and push it to upstream
+By using Heroku create it will create a Git URL where we can use it and push the changes to master and  upstream
+<p>Youtube link:</p> <a href="https://www.youtube.com/watch?v=bGqldMMCa7M">https://www.youtube.com/watch?v=bGqldMMCa7M</a>
+<p>Application Link:</p> <a href="https://pure-springs-47856.herokuapp.com">https://pure-springs-47856.herokuapp.com</a>
 
 
 </html>
